@@ -1,2 +1,6 @@
 [theme]
 base = "dark"
+
+[server]
+# Keep startup local to this dashboard; skip automatic global Skill updates.
+headless = true

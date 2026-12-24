@@ -102,6 +102,7 @@ python -m streamlit run dashboard/app.py --server.port 8501
 ```
 
 Run this command from the repository root so Streamlit loads `.streamlit/config.toml`.
+The repository sets `server.headless = true` to keep Streamlit 1.68+ startup from automatically updating global Agent Skills. Open [http://localhost:8501](http://localhost:8501) manually after startup; the dashboard remains interactive. Do not override headless mode if you want to avoid that startup side effect.
 The stretch-width dataframe API requires Streamlit 1.49 or newer within 1.x;
 this C workbench retains its stricter `streamlit>=1.64.0,<2` dependency.
 Upgrade older dashboard environments before opening a kernel run.
