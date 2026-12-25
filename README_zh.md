@@ -98,6 +98,8 @@ python -m streamlit run dashboard/app.py --server.port 8501
 ```
 
 请从仓库根目录启动，让 Streamlit 加载 `.streamlit/config.toml`。
+仓库默认设置 `server.headless = true`，避免 Streamlit 1.68+ 启动时自动更新全局 Agent Skill。启动后请在浏览器中手动打开 [http://127.0.0.1:8501](http://127.0.0.1:8501)，看板交互功能不受影响。如需避免该启动副作用，请勿覆盖 headless 设置。
+默认 `server.address = "127.0.0.1"` 仅监听本机。工作台可以修改复核记录、恢复可能产生费用的运行；如确需远程部署，请显式配置监听地址，并在开放访问前配置身份认证和网络访问控制。headless 模式不是访问控制。
 Dashboard 当前支持项目暗色主题，尚不支持自定义浅色主题。
 
 选择 `demo` 与实际 run，查看标签、最终动作、失败案例和预算预留。默认分支已集成接受、改判、弃权及复核数据集功能，见 [C 工作台使用说明](docs/first-user-acceptance.md)。已发布的 B 版本仍提供运行查看；C 合并不等于已发布。
