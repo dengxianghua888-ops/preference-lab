@@ -2,5 +2,7 @@
 base = "dark"
 
 [server]
-# Keep startup local to this dashboard; skip automatic global Skill updates.
+# This workbench can change reviews and resume paid runs; use loopback by default.
+address = "127.0.0.1"
+# Skip automatic global Skill updates at startup.
 headless = true
